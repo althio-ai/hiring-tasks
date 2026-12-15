@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Take home assignment · Althio</title>
+<meta name="description" content="The take-home assignment for the Product Engineer role at Althio. Download the brief, build the agent that keeps the magic running, and check your flag.">
+<meta name="author" content="Althio">
+<meta name="theme-color" content="#f8f6f2">
+<link rel="canonical" href="https://hiring.althio.ai/product-engineer/tasks/1/">
+<link rel="icon" type="image/png" href="favicon-light.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="favicon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="favicon-light.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Althio">
+<meta property="og:title" content="Take home assignment · Althio">
+<meta property="og:description" content="The take-home assignment for the Product Engineer role at Althio. Download the brief, build the agent that keeps the magic running, and check your flag.">
+<meta property="og:url" content="https://hiring.althio.ai/product-engineer/tasks/1/">
+<meta property="og:image" content="https://althio.ai/og/pages/careers.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Careers at Althio">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Take home assignment · Althio">
+<meta name="twitter:description" content="The take-home assignment for the Product Engineer role at Althio. Download the brief, build the agent that keeps the magic running, and check your flag.">
+<meta name="twitter:image" content="https://althio.ai/og/pages/careers.png">
+<meta name="twitter:image:alt" content="Careers at Althio">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://althio.ai/#organization","name":"Althio","legalName":"Althio, Inc.","url":"https://althio.ai/","logo":"https://althio.ai/img/mark.png","sameAs":["https://www.linkedin.com/company/althioai/"]},{"@type":"WebPage","@id":"https://hiring.althio.ai/product-engineer/tasks/1/#webpage","url":"https://hiring.althio.ai/product-engineer/tasks/1/","name":"Take home assignment · Althio","description":"The take-home assignment for the Product Engineer role at Althio. Download the brief, build the agent that keeps the magic running, and check your flag.","inLanguage":"en","about":{"@id":"https://althio.ai/#organization"},"isPartOf":{"@id":"https://althio.ai/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://althio.ai/og/pages/careers.png","width":1200,"height":630}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Careers","item":"https://hiring.althio.ai/careers/"},{"@type":"ListItem","position":2,"name":"Product Engineer","item":"https://hiring.althio.ai/product-engineer/"},{"@type":"ListItem","position":3,"name":"Take-home task","item":"https://hiring.althio.ai/product-engineer/tasks/1/"}]}]}</script>
+<style>
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-roman-400.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-italic-400.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-roman-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-italic-500.ttf') format('truetype');font-weight:500;font-style:italic;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-roman-600.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-italic-600.ttf') format('truetype');font-weight:600;font-style:italic;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-roman-700.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:'Newsreader';src:url('fonts/NR-text-italic-700.ttf') format('truetype');font-weight:700;font-style:italic;font-display:swap;}
+@font-face{font-family:'Newsreader Display';src:url('fonts/NR-display-roman-500.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'Newsreader Display';src:url('fonts/NR-display-italic-500.ttf') format('truetype');font-weight:500;font-style:italic;font-display:swap;}
+@font-face{font-family:'JetBrains Mono';src:url('fonts/JetBrainsMono-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'JetBrains Mono';src:url('fonts/JetBrainsMono-Medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+:root{--ink:#221f1c;--paper:#f8f6f2;--muted:rgba(34,31,28,.62);--green:#3d5244;--green-dark:#2f4035;--cranberry:#a8543e;--gold:#a8863f;
+ --title:#a3222c;--line:#e4ddd0;--line-strong:#cbbfa9;--field:#fffdf9;--ok:#3d5244;--ok-bg:#e6ece5;--no-bg:#f6e6df;--no-ink:#7d3523}
+*{box-sizing:border-box}
+html{background:var(--paper);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.62 'Newsreader',Georgia,serif;-webkit-font-smoothing:antialiased}
+header.site{background:transparent;border-bottom:1px solid var(--line)}
+header.site .in{max-width:680px;margin:0 auto;padding:0 24px;height:60px;display:flex;justify-content:space-between;align-items:center;gap:28px}
+.brand{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);border:0}.brand svg{display:block;height:21px;width:74px}
+.role{font-style:italic;font-size:16px;line-height:1;color:var(--muted)}
+.role a{color:var(--muted);text-decoration:none;transition:color .15s}
+.role a:hover{color:var(--green)}
+.role a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.hero{background:transparent;color:var(--ink);text-align:left;max-width:680px;margin:0 auto;padding:72px 24px 0;border-bottom:0}
+.hero .starmark{width:46px;height:46px;margin:0 0 18px;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBvbHlnb24gcG9pbnRzPSIyNC4wMCw1LjAwIDI4LjcwLDE4LjUzIDQzLjAyLDE4LjgyIDMxLjYxLDI3LjQ3IDM1Ljc2LDQxLjE4IDI0LjAwLDMzLjAwIDEyLjI0LDQxLjE4IDE2LjM5LDI3LjQ3IDQuOTgsMTguODIgMTkuMzAsMTguNTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I1OGIyYSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWdvbiBwb2ludHM9IjI0LjAwLDE2LjAwIDI2LjEyLDIyLjA5IDMyLjU2LDIyLjIyIDI3LjQyLDI2LjExIDI5LjI5LDMyLjI4IDI0LjAwLDI4LjYwIDE4LjcxLDMyLjI4IDIwLjU4LDI2LjExIDE1LjQ0LDIyLjIyIDIxLjg4LDIyLjA5IiBmaWxsPSIjYjU4YjJhIiBmaWxsLW9wYWNpdHk9IjAuOSIvPjwvc3ZnPg==) center/contain no-repeat}
+.hero h1{font-family:'Newsreader Display','Newsreader',Georgia,serif;font-weight:500;font-size:clamp(44px,8vw,68px);line-height:1.02;margin:0;letter-spacing:-.01em;color:var(--ink)}
+.hero .rule{width:80px;height:1px;background:#b58b2a;opacity:.75;margin:24px 0 16px}
+.hero .sub{margin:0;font-size:16px;line-height:1.5;color:var(--ink)}
+.hero .meta{font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8a3a30;opacity:.9;margin:0}
+.wrap{max-width:680px;margin:0 auto;padding:52px 24px 32px}
+.lede{font-style:normal;font-size:21px;line-height:1.6;color:#3a352e;margin:0 0 8px}
+h2{font-family:'Newsreader Display','Newsreader',Georgia,serif;font-weight:500;font-size:32px;line-height:1.2;color:var(--green);margin:52px 0 18px;padding-bottom:6px;border-bottom:1px solid rgba(168,84,62,.5)}
+p{margin:0 0 16px}
+ol{list-style:none;padding:0;margin:0 0 30px;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:0 0 12px 42px}
+ol li::before{content:counter(s);position:absolute;left:0;top:.2em;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font:600 14px/26px 'Newsreader',Georgia,serif;text-align:center}
+code{font:500 .8em 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#efeae1;color:var(--ink);padding:2px 6px;border-radius:3px}
+.lede a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.row{display:flex;gap:10px;align-items:stretch}
+input{flex:1;min-width:0;height:50px;font:500 16px/1 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:1.2px;
+ padding:0 14px;border:1px solid var(--line-strong);border-radius:4px;background:var(--field);color:var(--ink);text-transform:uppercase;transition:border-color .15s,box-shadow .15s}
+input::placeholder{color:#b3a993;letter-spacing:1.2px}
+input:hover{border-color:#b4a68b}
+input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(61,82,68,.15)}
+input[aria-invalid="true"]{border-color:var(--cranberry);box-shadow:0 0 0 3px rgba(168,84,62,.14)}
+button{min-width:108px;height:50px;padding:0 24px;border:0;border-radius:4px;background:var(--green);color:#fff;cursor:pointer;
+ font:600 17px/1 'Newsreader',Georgia,serif;letter-spacing:.02em;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s}
+button:hover{background:var(--green-dark)}
+button:disabled{cursor:wait;background:var(--green-dark)}
+button.busy::before{content:"";width:13px;height:13px;border-radius:50%;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#out{margin-top:14px;font-size:17px;line-height:1.5;padding:12px 16px;border-left:3px solid transparent}
+#out:empty{display:none}
+#out.ok{background:var(--ok-bg);border-left-color:var(--ok);color:#24352a}
+#out.no{background:var(--no-bg);border-left-color:var(--cranberry);color:var(--no-ink)}
+#out b{font-weight:600}
+.lit{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;overflow:auto;background:rgba(34,31,28,.6);-webkit-backdrop-filter:blur(6px) saturate(.8);backdrop-filter:blur(6px) saturate(.8);animation:litfade .5s ease both}
+.lit[hidden]{display:none}
+body.lit-open{overflow:hidden}
+.lit-card{position:relative;width:min(460px,100%);padding:148px 32px 32px;margin-top:118px;text-align:center;background:var(--paper);border:3px double #c2a466;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:cardin .7s .3s cubic-bezier(.2,.7,.2,1) both}
+.lit-stage{position:absolute;left:50%;top:-124px;width:240px;height:250px;margin-left:-120px;perspective:900px;animation:litfade .45s ease both}
+.lit-glow{position:absolute;inset:-70px;border-radius:50%;background:radial-gradient(circle,rgba(255,226,140,.6) 0,rgba(255,214,110,.2) 40%,rgba(255,214,110,0) 68%);animation:glow 1.8s .2s ease-out both}
+.lit-spin{position:absolute;inset:0;transform-style:preserve-3d;animation:spinin 1.9s cubic-bezier(.16,.8,.24,1) both,sway 7s 1.9s ease-in-out infinite}
+.lit-spin svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lit-spin .front{transform:translateZ(0);backface-visibility:hidden;filter:drop-shadow(0 10px 18px rgba(90,60,0,.35))}
+.lit-spin .back{transform:rotateY(180deg) translateZ(14px);backface-visibility:hidden}
+.lit-kicker{font-weight:600;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#8a6d12;margin:0 0 10px}
+.lit-name{font-family:'Newsreader Display','Newsreader',Georgia,serif;font-weight:500;font-style:normal;font-size:clamp(36px,7vw,48px);line-height:1.08;letter-spacing:-.01em;color:var(--title);margin:0 0 14px}
+.lit-line{font-style:normal;font-size:18px;line-height:1.55;color:var(--ink);margin:0 auto 24px;max-width:380px}
+.lede a{color:var(--green);text-decoration:none;border-bottom:2px solid rgba(110,160,115,.55);padding-bottom:1px;transition:color .15s,border-color .15s}
+.lede a:hover{color:var(--green-dark);border-bottom-color:var(--green)}
+.lede code{font-style:normal}
+#f{margin-top:26px}
+.submit{margin:22px 0 0;font-size:18px;line-height:1.6;color:var(--ink)}
+.submit a{color:var(--green);text-decoration:none;border-bottom:2px solid rgba(110,160,115,.55);padding-bottom:1px;transition:color .15s,border-color .15s}
+.submit a:hover{color:var(--green-dark);border-bottom-color:var(--green)}
+.submit a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.lit-card{z-index:1}
+.lit-line{text-wrap:balance}
+.lit-card:focus{outline:none}
+#lit-fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.lit-card .lit-btn{min-width:0;height:46px;padding:0 34px;border:1px solid rgba(163,34,44,.45);border-radius:999px;background:transparent;color:var(--title);font:500 17px/1 'Newsreader',Georgia,serif;letter-spacing:.02em;transition:background .15s,border-color .15s}
+.lit-card .lit-btn:hover{background:rgba(163,34,44,.06);border-color:rgba(163,34,44,.7)}
+.lit-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.lit-card .lit-save{background:#a3222c;border-color:#a3222c;color:#fffdf8}
+.lit-card .lit-save:hover{background:#8c1c25;border-color:#8c1c25}
+@keyframes litfade{from{opacity:0}to{opacity:1}}
+@keyframes cardin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes glow{0%{opacity:0;transform:scale(.3)}60%{opacity:1;transform:scale(1.15)}100%{opacity:.85;transform:scale(1)}}
+@keyframes spinin{0%{transform:scale(.2) rotateY(-900deg) rotateX(24deg)}100%{transform:scale(1) rotateY(0) rotateX(0)}}
+@keyframes sway{0%,100%{transform:rotateY(0) rotateX(0)}25%{transform:rotateY(22deg) rotateX(5deg)}75%{transform:rotateY(-22deg) rotateX(-5deg)}}
+@media (max-width:560px){.lit-stage{width:190px;height:198px;margin-left:-95px;top:-98px}.lit-card{padding:118px 22px 26px;margin-top:96px}.lit-line{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.lit,.lit-card,.lit-stage,.lit-spin,.lit-glow{animation:none}}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+body>header,body>nav,body>.wrap,body>footer{width:100%}
+body>.wrap{flex:1 0 auto;padding-bottom:0}
+footer.site{margin-top:88px;border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--muted)}
+footer.site .in{max-width:680px;margin:0 auto;padding:18px 24px 28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer.site a{color:var(--muted);text-decoration:none;border:0;padding:0;transition:color .15s}
+footer.site a:hover{color:var(--green)}
+footer.site a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+@media (max-width:560px){footer.site{margin-top:72px}footer.site .in{padding:16px 20px 24px}}
+nav.crumbs{background:transparent;border-bottom:1px solid var(--line)}
+nav.crumbs .in{max-width:680px;margin:0 auto;padding:11px 24px;font-size:15px;line-height:1.4;color:var(--muted)}
+nav.crumbs a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(110,160,115,.55)}
+nav.crumbs a:hover{color:var(--green-dark);border-bottom-color:var(--green)}
+nav.crumbs a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+nav.crumbs .sep{margin:0 9px;color:var(--line-strong)}
+nav.crumbs [aria-current]{color:var(--ink)}
+@media (max-width:560px){body{font-size:17.5px}.hero{padding:52px 20px 0}.wrap{padding:40px 20px 28px}header.site .in{padding:0 20px}nav.crumbs .in{padding:10px 20px;font-size:14px}
+ .lede{font-size:19px}h2{font-size:27px;margin-top:44px}input{letter-spacing:.5px;padding:0 12px}input::placeholder{letter-spacing:.5px}
+ button{min-width:88px;padding:0 16px}header.site .role .full{display:none}.submit{font-size:17px}}
+</style></head><body>
+<header class="site"><div class="in"><a class="brand" href="https://althio.ai/"><svg role="img" aria-label="Althio" width="74" height="21" xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 1052 300" fill="#23201c"><path fill-rule="evenodd" clip-rule="evenodd" stroke="#23201c" stroke-width="12" stroke-linejoin="round" d="M321.426 272.095C317.286 272.335 313.486 270.205 310.246 267.755C296.966 257.695 299.326 241.995 299.376 227.125C299.386 223.125 299.366 219.125 299.356 215.125C299.236 164.125 299.396 113.125 299.386 62.125C299.376 47.795 299.326 33.455 299.366 19.125C299.386 13.315 297.936 5.475 300.426 0.244995C306.456 -0.635005 312.606 4.42501 316.276 8.79501C326.306 20.745 322.916 41.495 322.896 56.125C322.826 107.455 322.546 158.795 322.736 210.125C322.786 224.455 322.626 238.795 322.636 253.125C322.646 258.895 324.086 266.995 321.426 272.095ZM560.426 123.955C573.496 113.935 583.566 104.465 599.586 98.825C636.946 85.675 681.656 99.345 698.016 137.095C707.436 158.845 704.136 185.875 704.116 209.125C704.106 224.125 704.036 239.125 704.096 254.125C704.116 259.545 705.606 267.705 702.426 272.105C698.366 272.265 694.466 270.155 691.326 267.695C677.556 256.915 680.926 238.625 680.916 223.125C680.906 210.795 680.956 198.455 680.936 186.125C680.906 157.835 679.016 135.255 650.396 121.665C645.096 119.145 639.186 117.645 633.376 116.965C623.666 115.825 613.636 116.735 604.236 119.345C597.606 121.195 591.156 123.915 585.226 127.425C560.066 142.305 560.176 162.885 560.066 189.125C559.996 204.125 560.036 219.125 559.976 234.125C559.936 242.795 559.806 251.455 559.846 260.125C559.866 264.075 560.656 268.505 558.426 271.815C553.026 272.865 547.176 268.135 543.646 264.405C533.306 253.505 536.866 230.305 536.866 216.125C536.866 163.455 536.726 110.795 536.906 58.125C536.946 44.455 536.866 30.795 536.866 17.125C536.866 11.955 535.376 4.395 538.166 0.125C552.946 0.805 560.006 17.515 559.936 30.125C559.836 50.455 559.896 70.795 559.906 91.125C559.916 101.775 558.636 113.495 560.426 123.955ZM773.736 22.075C797.946 18.295 804.006 54.325 780.366 58.395C755.046 62.745 749.296 25.895 773.736 22.075ZM414.426 67.805C416.526 70.785 415.826 74.575 415.826 78.125C415.826 85.365 415.086 93.015 416.346 100.125C432.526 101.395 449.186 100.195 465.426 100.245C471.986 100.255 480.096 101.825 480.066 110.125C480.026 119.005 470.996 119.265 464.426 119.285C448.466 119.335 432.366 118.675 416.426 119.505C414.176 129.705 415.796 143.465 415.786 154.125C415.786 175.775 415.346 197.475 415.746 219.125C415.956 230.735 420.046 241.605 430.806 247.215C442.926 253.525 458.426 251.465 471.386 249.365C476.586 248.515 482.106 246.495 487.246 247.125C490.306 257.885 473.976 268.975 465.126 271.225C443.926 276.625 416.596 272.785 402.546 254.475C392.576 241.495 392.396 225.765 392.416 210.125C392.436 189.795 392.386 169.455 392.396 149.125C392.406 139.805 394.156 128.125 391.426 119.285C388.306 119.245 385.026 119.545 381.926 119.115C374.266 118.045 369.956 110.765 373.426 103.605C375.886 98.535 391.986 84.735 396.976 80.165C402.086 75.475 407.106 68.195 414.426 67.805ZM251.426 271.215C243.596 275.225 231.336 267.995 225.486 262.575C219.256 256.785 216.966 248.915 213.666 241.365C207.796 227.905 201.866 214.455 196.156 200.915C191.626 190.175 186.756 179.585 182.296 168.815C177.626 157.555 173.136 145.715 166.826 135.265C155.616 116.695 135.746 103.305 114.426 99.765C107.146 98.555 99.7862 98.005 92.4262 98.835C82.8662 99.925 73.7062 102.945 65.1962 107.375C57.0162 111.625 49.4162 117.665 43.5662 124.785C40.0862 129.025 37.4762 134.405 33.5862 138.125C28.6762 136.835 17.6062 130.935 14.4262 127.155C17.9062 116.905 27.7462 106.905 35.7462 99.955C67.1862 72.645 115.096 66.865 151.256 88.795C182.576 107.785 191.326 132.005 205.206 163.875C213.796 183.605 222.696 203.235 230.906 223.135C235.446 234.135 240.556 244.915 245.206 255.885C247.206 260.615 251.186 266.065 251.426 271.215ZM787.506 272.125C778.396 271.895 769.206 262.635 767.156 254.005C765.766 248.155 766.206 242.085 766.206 236.125C766.236 203.125 766.186 170.125 766.226 137.125C766.236 127.455 766.196 117.795 766.206 108.125C766.216 103.265 765.446 97.745 766.866 93.125C779.466 90.165 789.026 107.625 789.376 118.125C790.646 155.695 789.356 193.535 789.316 231.125C789.306 240.455 789.266 249.795 789.296 259.125C789.306 263.665 790.396 268.535 787.506 272.125ZM926.506 92.965C939.056 91.405 952.496 92.615 964.556 96.415C1026.08 115.785 1053.48 191.885 1011.34 243.505C1003.27 253.375 993.676 261.525 982.516 267.695C972.736 273.095 961.496 276.955 950.396 278.345C936.516 280.085 921.596 279.515 908.326 274.775C887.306 267.285 869.006 254.135 857.136 234.915C829.216 189.705 844.546 130.885 890.556 104.735C901.696 98.405 913.806 94.555 926.506 92.965ZM928.586 116.015C918.926 117.225 909.406 120.255 900.986 125.195C848.566 155.955 858.106 234.005 915.156 252.955C924.496 256.055 934.376 257.205 944.186 256.185C993.216 251.065 1023.57 198.155 1000.41 153.645C995.826 144.855 989.496 137.445 981.896 131.155C974.896 125.355 966.266 120.915 957.556 118.395C948.226 115.695 938.236 114.805 928.586 116.015ZM3.42618 155.815C10.0962 159.365 16.7562 162.915 23.4262 166.465C24.7262 172.075 23.5062 178.295 24.1162 184.125C25.2162 194.515 28.8562 205.665 34.5562 214.475C57.4762 249.875 105.636 261.855 140.616 235.805C149.156 229.445 156.566 221.245 161.686 211.905C164.066 207.555 165.746 202.585 168.426 198.495C173.266 202.945 175.306 211.955 178.076 217.985C179.016 220.015 181.016 222.645 180.666 224.965C180.196 228.095 173.576 235.945 171.356 238.535C161.596 249.865 149.636 259.215 135.786 265.035C84.2662 286.725 28.0462 261.925 6.94617 211.115C1.65617 198.405 -0.633806 183.915 0.346194 170.175C0.666194 165.755 0.67618 159.345 3.42618 155.815Z"></path></svg></a><div class="role"><a href="../../../careers/">Careers</a></div></div></header>
+<nav class="crumbs" aria-label="Breadcrumb"><div class="in"><a href="../../../careers/">Careers</a><span class="sep" aria-hidden="true">/</span><a href="../../">Product Engineer</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Take-home task</span></div></nav>
+<header class="hero">
+<h1>Take home assignment</h1>
+<div class="rule"></div>
+<p class="sub">Deadline: as set in your email</p>
+</header>
+<div class="wrap">
+<main>
+<p class="lede">This is the take-home task for the Product Engineer role at Althio. <a href="letter-room-brief.pdf" download>The brief</a> has everything: the setting, the files you get, and what we’d like you to build. When you’re done, paste the flag that <code>digest.py</code> printed on your final run below to light the star.</p>
+
+<form id="f">
+ <label for="flag" class="sr-only">Flag printed by digest.py after your final run</label>
+ <div class="row"><input id="flag" placeholder="LR-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" autocapitalize="characters" maxlength="40">
+ <button id="go" type="submit">Light it</button></div>
+</form>
+<div id="out" role="status"></div>
+<p class="submit">When you’re ready to send it in, the last page of <a href="letter-room-brief.pdf" download>the brief</a> has the submission guidelines.</p>
+<section id="lit" class="lit" role="dialog" aria-modal="true" aria-labelledby="lit-name" hidden>
+ <canvas id="lit-fx" aria-hidden="true"></canvas>
+ <div class="lit-card" tabindex="-1">
+  <div class="lit-stage" aria-hidden="true"><div class="lit-glow"></div><div class="lit-spin"><svg viewBox="0 0 200 208" class="back" aria-hidden="true"><polygon points="100,106 100.0,10.0 123.5,73.6" fill="#eed687"/><polygon points="100,106 123.5,73.6 191.3,76.3" fill="#a6863d"/><polygon points="100,106 191.3,76.3 138.0,118.4" fill="#c0a358"/><polygon points="100,106 138.0,118.4 156.4,183.7" fill="#836019"/><polygon points="100,106 156.4,183.7 100.0,146.0" fill="#ab8c42"/><polygon points="100,106 100.0,146.0 43.6,183.7" fill="#97752d"/><polygon points="100,106 43.6,183.7 62.0,118.4" fill="#ccb064"/><polygon points="100,106 62.0,118.4 8.7,76.3" fill="#c5a95d"/><polygon points="100,106 8.7,76.3 76.5,73.6" fill="#f5df8f"/><polygon points="100,106 76.5,73.6 100.0,10.0" fill="#ceb367"/><line x1="100" y1="106" x2="100.0" y2="10.0" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="191.3" y2="76.3" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="156.4" y2="183.7" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="43.6" y2="183.7" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="8.7" y2="76.3" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="none" stroke="#7a5c18" stroke-opacity=".5" stroke-width="1"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-1px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-2px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#7a5812"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-3px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-4px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#7a5812"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-5px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-6px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#7a5812"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-7px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-8px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#7a5812"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-9px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-10px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#7a5812"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-11px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-12px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#7a5812"/></svg><svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-13px)" aria-hidden="true"><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="#8a6516"/></svg><svg viewBox="0 0 200 208" class="front" aria-hidden="true"><polygon points="100,106 100.0,10.0 123.5,73.6" fill="#eed687"/><polygon points="100,106 123.5,73.6 191.3,76.3" fill="#a6863d"/><polygon points="100,106 191.3,76.3 138.0,118.4" fill="#c0a358"/><polygon points="100,106 138.0,118.4 156.4,183.7" fill="#836019"/><polygon points="100,106 156.4,183.7 100.0,146.0" fill="#ab8c42"/><polygon points="100,106 100.0,146.0 43.6,183.7" fill="#97752d"/><polygon points="100,106 43.6,183.7 62.0,118.4" fill="#ccb064"/><polygon points="100,106 62.0,118.4 8.7,76.3" fill="#c5a95d"/><polygon points="100,106 8.7,76.3 76.5,73.6" fill="#f5df8f"/><polygon points="100,106 76.5,73.6 100.0,10.0" fill="#ceb367"/><line x1="100" y1="106" x2="100.0" y2="10.0" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="191.3" y2="76.3" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="156.4" y2="183.7" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="43.6" y2="183.7" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><line x1="100" y1="106" x2="8.7" y2="76.3" stroke="#fff4cc" stroke-opacity=".55" stroke-width="1"/><polygon points="100.0,10.0 123.5,73.6 191.3,76.3 138.0,118.4 156.4,183.7 100.0,146.0 43.6,183.7 62.0,118.4 8.7,76.3 76.5,73.6" fill="none" stroke="#7a5c18" stroke-opacity=".5" stroke-width="1"/></svg></div></div>
+  <p class="lit-kicker">The star is lit</p>
+  <p class="lit-name" id="lit-name"></p>
+  <p class="lit-line">Every letter answered, every sleigh booked once.</p>
+  <div class="lit-actions"><button type="button" id="lit-save" class="lit-btn lit-save">Save star</button><button type="button" id="lit-close" class="lit-btn">Close</button></div>
+ </div>
+</section>
+
+</main>
+</div>
+<footer class="site"><div class="in"><span>© Althio, Inc.</span><a href="https://althio.ai/">althio.ai</a></div></footer>
+<script>
+const KEYS=[{"s":"f663fae48720e48bb6e090c5cd559dba","w":"da720ea044312bbd7bb5f820aa4fc5992ee796138bd6dfbe1669d99def237ee8","e":"35795eb32642886957c829d604"},{"s":"5c685cba89c689ed61b8dd48d8f00e12","w":"4fd931f22e2fa43ff2cabadae7936436bce1803a43518778a854be4bce968491","e":"1d60a3b428a9566b70678f862084"},{"s":"db6f51f3436c328483c58a1c66b80feb","w":"7fb81467a4bcb5f78637a53c33473e6ab1300ed4227096981d140c53ca6f543b","e":"30347f811030312cfbfc55bdbf9b85"}], ITER=200000;
+let fxRaf=0,fxT=0;
+function stopFx(){cancelAnimationFrame(fxRaf);clearTimeout(fxT);const c=document.getElementById("lit-fx");c.getContext("2d").clearRect(0,0,c.width,c.height);}
+function confetti(){
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const c=document.getElementById("lit-fx"),g=c.getContext("2d"),d=Math.min(window.devicePixelRatio||1,2);
+ c.width=innerWidth*d;c.height=innerHeight*d;
+ const W=c.width,H=c.height,cols=["#b58b2a","#d9b45a","#f0d98c","#a3222c","#a8543e","#3d5244"],P=[];
+ const burst=(ox,oy,a0,a1,n,v0,v1)=>{for(let i=0;i<n;i++){const a=(a0+Math.random()*(a1-a0))*Math.PI/180,v=(v0+Math.random()*(v1-v0))*d;
+  P.push({x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v,w:(4+Math.random()*4)*d,h:(8+Math.random()*7)*d,r:Math.random()*6.3,vr:(Math.random()-.5)*.3,f:Math.random()*6.3,c:cols[(Math.random()*cols.length)|0],o:Math.random()<.3});}};
+ burst(W*.04,H*.96,-80,-40,90,15,26);
+ burst(W*.96,H*.96,-140,-100,90,15,26);
+ fxT=setTimeout(()=>{const r=document.querySelector(".lit-stage").getBoundingClientRect();burst((r.left+r.width/2)*d,(r.top+r.height/2)*d,0,360,70,4,11);},1500);
+ const t0=performance.now();
+ const step=t=>{g.clearRect(0,0,W,H);let live=0;
+  for(const q of P){q.vy+=.28*d;q.vx*=.988;q.vy*=.988;q.x+=q.vx;q.y+=q.vy;q.r+=q.vr;q.f+=.14;if(q.y>H+40)continue;live++;
+   g.save();g.translate(q.x,q.y);g.rotate(q.r);g.scale(1,Math.cos(q.f));g.fillStyle=q.c;
+   if(q.o){g.beginPath();g.arc(0,0,q.w*.6,0,6.3);g.fill();}else g.fillRect(-q.w/2,-q.h/2,q.w,q.h);g.restore();}
+  if(live||t-t0<1700)fxRaf=requestAnimationFrame(step);else g.clearRect(0,0,W,H);};
+ fxRaf=requestAnimationFrame(step);}
+const STAR_PAL=[["#f5df8f","#ceb367","#a6863d","#836019","#7a5812"],["#eeb0a8","#cf5f63","#a3222c","#7d1a22","#5e1218"],["#c3d0bd","#8fa894","#5d7563","#3d5244","#25332a"]];
+function starGeom(sd){const n=5+sd[0]%4,k=.36+sd[1]/255*.2,rot=-Math.PI/2+(sd[2]/255-.5)*Math.PI/n*.5,pal=STAR_PAL[sd[3]%3],acc=STAR_PAL[(sd[3]+1+sd[4]%2)%3],R=96,pts=[];
+ for(let i=0;i<2*n;i++){const a=rot+i*Math.PI/n,r=i%2?R*k:R;pts.push([100+r*Math.cos(a),106+r*Math.sin(a)]);}
+ const F=pts.map((p,i)=>[p,pts[(i+1)%(2*n)],pal[(i%2?2:0)+((sd[5+i%3]>>(i&7))&1)]]);
+ return {n:n,pts:pts,F:F,pal:pal,acc:acc,dot:R*k*.3};}
+const f1=x=>x.toFixed(1),pp=a=>a.map(p=>f1(p[0])+","+f1(p[1])).join(" ");
+function starFace(g,cls){return '<svg viewBox="0 0 200 208" class="'+cls+'" aria-hidden="true">'+g.F.map(t=>'<polygon points="100,106 '+pp([t[0],t[1]])+'" fill="'+t[2]+'"/>').join("")+'<polygon points="'+pp(g.pts)+'" fill="none" stroke="'+g.pal[4]+'" stroke-opacity=".5" stroke-width="1" stroke-linejoin="round"/><circle cx="100" cy="106" r="'+f1(g.dot)+'" fill="'+g.acc[2]+'" stroke="'+g.acc[3]+'" stroke-width="1"/></svg>';}
+function starSpin(sd){const g=starGeom(sd);let h=starFace(g,"back");for(let z=1;z<=13;z++)h+='<svg viewBox="0 0 200 208" class="lyr" style="transform:translateZ(-'+z+'px)" aria-hidden="true"><polygon points="'+pp(g.pts)+'" fill="'+g.pal[z%2?3:4]+'"/></svg>';return h+starFace(g,"front");}
+function saveStar(){const sd=window.__sd;if(!sd)return;const g=starGeom(sd),c=document.createElement("canvas");c.width=800;c.height=832;const x=c.getContext("2d");
+ x.fillStyle="#f8f6f2";x.fillRect(0,0,800,832);x.scale(4,4);x.lineJoin="round";
+ for(const t of g.F){x.beginPath();x.moveTo(100,106);x.lineTo(t[0][0],t[0][1]);x.lineTo(t[1][0],t[1][1]);x.closePath();x.fillStyle=t[2];x.fill();x.strokeStyle=t[2];x.lineWidth=.4;x.stroke();}
+ x.beginPath();g.pts.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.closePath();x.globalAlpha=.5;x.strokeStyle=g.pal[4];x.lineWidth=1;x.stroke();x.globalAlpha=1;
+ x.beginPath();x.arc(100,106,g.dot,0,2*Math.PI);x.fillStyle=g.acc[2];x.fill();x.strokeStyle=g.acc[3];x.stroke();
+ c.toBlob(b=>{const u=URL.createObjectURL(b),l=document.createElement("a");l.href=u;l.download="letter-room-star.png";document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);},"image/png");}function reveal(name,sd){window.__sd=sd;document.querySelector(".lit-spin").innerHTML=starSpin(sd);const s=document.getElementById("lit");s.querySelector(".lit-name").textContent="Well done, "+name+".";s.hidden=false;document.body.classList.add("lit-open");document.querySelector(".lit-card").focus({preventScroll:true});confetti();}
+function unreveal(){const s=document.getElementById("lit");if(s.hidden)return;stopFx();s.hidden=true;document.body.classList.remove("lit-open");document.getElementById("flag").focus();}
+document.getElementById("lit-close").addEventListener("click",unreveal);
+document.getElementById("lit-save").addEventListener("click",saveStar);
+document.getElementById("lit").addEventListener("click",e=>{if(e.target.id==="lit")unreveal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")unreveal();});
+const hex2b=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
+const b2hex=b=>Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");
+async function derive(flag,K){
+  const k=await crypto.subtle.importKey("raw",new TextEncoder().encode(flag),"PBKDF2",false,["deriveBits"]);
+  return await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:hex2b(K.s),iterations:ITER},k,256+K.e.length*4);
+}
+const inp=document.getElementById("flag");
+inp.addEventListener("input",()=>{inp.removeAttribute("aria-invalid");const o=document.getElementById("out");o.className="";o.textContent="";});
+document.getElementById("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const out=document.getElementById("out"),btn=document.getElementById("go");
+  const flag=inp.value.trim().toUpperCase();
+  out.className="";out.textContent="";inp.removeAttribute("aria-invalid");
+  if(!/^LR-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}$/.test(flag)){inp.setAttribute("aria-invalid","true");out.className="no";out.textContent="That doesn’t look like a flag: LR- then three groups of four (0 to 9, A to F).";return;}
+  if(!(window.crypto&&crypto.subtle)){out.className="no";out.textContent="This browser can’t run the check (WebCrypto unavailable).";return;}
+  btn.disabled=true;btn.classList.add("busy");btn.setAttribute("aria-busy","true");btn.textContent="Checking…";
+  try{
+    let ok=false;
+    for(const K of KEYS){const bits=new Uint8Array(await derive(flag,K));
+      if(b2hex(bits.slice(0,32))===K.w){ok=true;const pl=hex2b(K.e).map((x,i)=>x^bits[32+i]);reveal(new TextDecoder().decode(pl.slice(8)),pl.slice(0,8));return;}}
+    out.className=ok?"ok":"no";
+    out.innerHTML=ok?"<span><b>Right flag.</b> Every letter answered, every sleigh booked once.</span>":"<span><b>Not this time.</b> digest.py’s warnings are a good place to look.</span>";
+  }finally{btn.disabled=false;btn.classList.remove("busy");btn.removeAttribute("aria-busy");btn.textContent="Light it";}
+});
+</script>
+</body></html>
